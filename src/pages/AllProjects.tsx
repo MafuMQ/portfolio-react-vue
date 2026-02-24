@@ -29,7 +29,8 @@ const images = {
   tic_tac_toe: new URL("../media/p_tic-tac-toe.png", import.meta.url).href,
   label: new URL("../media/p_label.jpg", import.meta.url).href,
   apparel: new URL("../media/p_apparel.png", import.meta.url).href,
-  art: new URL("../media/p_art.jpg", import.meta.url).href
+  art: new URL("../media/p_art.jpg", import.meta.url).href,
+  ipangela: new URL("../media/p_ipangela.jpg", import.meta.url).href,
 } as const;
 
 const allProjects = [
@@ -55,9 +56,20 @@ const allProjects = [
     github: "https://github.com/Cwengii/GK-AH-CwengzStars",
     demo: "https://gk-ah-cwengz-stars.vercel.app/"
   },
-  {
+    {
     id: 3,
-    title: "Profit Optimization Platform",
+    title: "New Profit Optimization Platform (Ipangela Finance)",
+    description: "A platform for businesses to optimize for profitability, using linear programming to discover the best combination of products to sell to maximize profit, given a set of constraints.",
+    image: images.ipangela,
+    tags: ["Flask", "AI", "Linear Programming"],
+    category: "AI/ML",
+    year: "2025",
+    github: "https://github.com/UnCrowned-K/Ipangela_Finance",
+    demo: "https://ipangela-finance.vercel.app/"
+  },
+  {
+    id: 4,
+    title: "Profit Optimization Platform (Old Version)",
     description: "A platform for businesses to optimize for profitability, using linear programming to discover the best combination of products to sell to maximize profit, given a set of constraints.",
     image: images.LP,
     tags: ["Flask", "AI", "Linear Programming"],
@@ -67,7 +79,18 @@ const allProjects = [
     demo: "https://ex2-lo.vercel.app/"
   },
     {
-    id: 4,
+    id: 5,
+    title: "Facial Recognition",
+    description: "A web application that uses facial recognition technology to compare 2 images and determine if they are of the same person, leveraging advanced machine learning algorithms.",
+    image: images.opencv2pics,
+    tags: ["OpenCV", "Python", "AI"],
+    category: "AI/ML",
+    year: "2023",
+    github: "https://github.com/MafuMQ/Facial-Recognition",
+    demo: "https://d21v4clbz3po4x.cloudfront.net/"
+  },
+    {
+    id: 6,
     title: "Break-Even Calculators Suite",
     description: "A collection of calculators that determine and visualize the break-even point for various scenarios, helping homeowners and businesses make informed financial decisions.",
     image: images.calculators,
@@ -78,7 +101,7 @@ const allProjects = [
     demo: "https://calculators-xi-seven.vercel.app/"
   },
     {
-    id: 5,
+    id: 7,
     title: "Solar Break-Even Calculator",
     description: "Calculates the break-even point for solar panel installations, helping homeowners and businesses make informed decisions about investing in solar energy.",
     image: images.solarBE,
@@ -89,7 +112,7 @@ const allProjects = [
     demo: "https://solar-break-even.vercel.app/"
   },
     {
-    id: 6,
+    id: 8,
     title: "Food Donation Platform",
     description: "A platform for businesses to donate excess food to local charities, helping to reduce food waste and support those in need.",
     image: images.foodDonation,
@@ -100,7 +123,7 @@ const allProjects = [
     demo: "https://mafuqhama.pythonanywhere.com/"
   },
   {
-    id: 7,
+    id: 9,
     title: "Return on Investment/Break-Even Calculator",
     description: "A web application that calculates the break-even point for various business scenarios, helping entrepreneurs make informed financial decisions.",
     image: images.roi,
@@ -111,18 +134,7 @@ const allProjects = [
     demo: "https://breakeven-py-web.vercel.app/"
   },
   {
-    id: 8,
-    title: "Facial Recognition",
-    description: "A web application that uses facial recognition technology to compare 2 images and determine if they are of the same person, leveraging advanced machine learning algorithms.",
-    image: images.opencv2pics,
-    tags: ["OpenCV", "Python", "AI"],
-    category: "AI/ML",
-    year: "2023",
-    github: "https://github.com/MafuMQ/Facial-Recognition",
-    demo: "https://d21v4clbz3po4x.cloudfront.net/"
-  },
-  {
-    id: 9,
+    id: 10,
     title: "React Chat App with Authentication",
     description: "A full stack chat application built with React, Node.js, Next.js, and Firebase, featuring user authentication, real-time messaging, and a modern UI.",
     image: images.jsChatApp,
@@ -133,7 +145,7 @@ const allProjects = [
     demo: "https://ex1-js-chat-app.vercel.app/"
   },
   {
-    id: 10,
+    id: 11,
     title: "Facial Detection",
     description: "A web application that detects faces in images using OpenCV and Python, providing real-time facial detection and recognition capabilities.",
     image: "---",
@@ -144,7 +156,7 @@ const allProjects = [
     demo: "https://facial-detection-ecru.vercel.app/"
   },
   {
-    id: 11,
+    id: 12,
     title: "Group Chat App",
     description: "A group chat app that uses restful APIs to allow users to create chat rooms, send messages, and manage user accounts, built with Python.",
     image: images.pythonChatApp,
@@ -155,7 +167,7 @@ const allProjects = [
     demo: "https://ex1-python-chat-app.vercel.app/"
   },
   {
-    id: 12,
+    id: 13,
     title: "Tic-Tac-Toe",
     description: "A classic tic-tac-toe game built with HTML, CSS, and JavaScript, featuring a clean UI and responsive design. Play with a friend.",
     image: images.tic_tac_toe,
@@ -166,7 +178,7 @@ const allProjects = [
     demo: "https://tic-tac-toe-sigma-orcin-21.vercel.app/"
   },
   {
-    id: 13,
+    id: 14,
     title: "Label Creation & Visualizations",
     description: "Created Logo and it's visualization as a label for various products.",
     image: images.label,
@@ -177,7 +189,7 @@ const allProjects = [
     demo: "https://mafumbangeni.blogspot.com/2024/07/label-visualizations.html"
   },
   {
-    id: 14,
+    id: 15,
     title: "Apparel Visualizations",
     description: "Visualizations based on logo for apparel products, showcasing the logo in various styles and contexts.",
     image: images.apparel,
@@ -188,7 +200,7 @@ const allProjects = [
     demo: "https://mafumbangeni.blogspot.com/2024/07/apparel-visualizations-based-on-logo.html"
   },
   {
-    id: 15,
+    id: 16,
     title: "Graphical Art",
     description: "A collection of graphical art pieces created using various design tools, showcasing creativity and design skills.",
     image: images.art,

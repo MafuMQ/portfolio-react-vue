@@ -7,6 +7,7 @@ const images = {
   LP: new URL("../media/p_LP.jpg", import.meta.url).href,
   solarBE: new URL("../media/p_solarBE.jpg", import.meta.url).href,
   instaGoods: new URL("../media/p_instaGoods.jpg", import.meta.url).href,
+  ipangela: new URL("../media/p_ipangela.jpg", import.meta.url).href,
 } as const;
 
 const projects = [
@@ -36,12 +37,12 @@ const projects = [
     id: 3,
     title: "Profit Optimization Platform",
     description: "A platform for businesses to optimize for profitability, using linear programming to discover the best combination of products to sell to maximize profit, given a set of constraints.",
-    image: images.LP,
+    image: images.ipangela,
     tags: ["Flask", "AI", "Linear Programming"],
     category: "AI/ML",
     year: "2025",
-    github: "https://github.com/MafuMQ/ex2-LO",
-    demo: "https://ex2-lo.vercel.app/"
+    github: "https://github.com/UnCrowned-K/Ipangela_Finance",
+    demo: "https://ipangela-finance.vercel.app/"
   },
   // {
   //   id: 4,
@@ -53,6 +54,17 @@ const projects = [
   //   year: "2025",
   //   github: "https://github.com/MafuMQ/solar-break-even",
   //   demo: "https://solar-break-even.vercel.app/"
+  // },
+  //   {
+  //   id: 3,
+  //   title: "Profit Optimization Platform",
+  //   description: "A platform for businesses to optimize for profitability, using linear programming to discover the best combination of products to sell to maximize profit, given a set of constraints.",
+  //   image: images.LP,
+  //   tags: ["Flask", "AI", "Linear Programming"],
+  //   category: "AI/ML",
+  //   year: "2025",
+  //   github: "https://github.com/MafuMQ/ex2-LO",
+  //   demo: "https://ipangela-finance.vercel.app/"
   // },
 ];
 
