@@ -38,7 +38,7 @@ export function WorkSection() {
   }, []);
 
   return (
-    <section id="work" className="bg-background py-24 md:py-32">
+    <section id="work" className="bg-background py-12 md:py-16">
       <div
         ref={sectionRef}
         className={`mx-auto max-w-[1400px] px-6 transition-all duration-700 ease-out md:px-12 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
@@ -68,7 +68,7 @@ function WorkCardItem({ card }: { card: WorkCard }) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   const handleMouseEnter = () => {
-    videoRef.current?.play().catch(() => {});
+    videoRef.current?.play().catch(() => { });
   };
 
   const handleMouseLeave = () => {
@@ -157,7 +157,7 @@ function WorkCardItem({ card }: { card: WorkCard }) {
                 className="pointer-events-auto flex w-48 items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-medium text-ink shadow-lg hover:bg-gray-100 transition-colors"
               >
                 View live demo
-                <svg className="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                <svg className="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
               </a>
             )}
             {card.sourceUrl && (
@@ -168,7 +168,7 @@ function WorkCardItem({ card }: { card: WorkCard }) {
                 className="pointer-events-auto flex w-48 items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-medium text-ink shadow-lg hover:bg-gray-100 transition-colors"
               >
                 View source
-                <svg className="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                <svg className="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
               </a>
             )}
             {card.href && card.href !== "#" && (
@@ -177,7 +177,7 @@ function WorkCardItem({ card }: { card: WorkCard }) {
                 className="pointer-events-auto flex w-48 items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-medium text-ink shadow-lg hover:bg-gray-100 transition-colors"
               >
                 View case study
-                <svg className="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                <svg className="h-4 w-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
               </a>
             )}
           </div>

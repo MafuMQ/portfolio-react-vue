@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils"
 
 const navLinks = [
   { label: "Work", href: "/#work", id: "work" },
-  // { label: "Lab", href: "/#labs", id: "labs" },
+  { label: "Lab", href: "/#labs", id: "labs" },
   { label: "About", href: "/about", id: "about" },
 ]
 
@@ -68,10 +68,10 @@ export function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-40">
-      <div className="mx-auto flex w-full justify-center px-6 pt-3 md:px-12">
+      <div className="w-full px-3 pt-3 md:px-12">
         <div
           className={cn(
-            "flex w-full items-center justify-between rounded-full border px-3 py-2 transition-all duration-500 md:px-3 md:py-2",
+            "mx-auto flex w-full items-center justify-between rounded-full border px-4 py-2 transition-all duration-500 md:px-6 md:py-2",
             scrolled
               ? "max-w-3xl border-border/60 bg-background/80 text-foreground shadow-sm backdrop-blur-md"
               : cn(
@@ -83,7 +83,7 @@ export function Header() {
           )}
         >
           <Link href="/" className="flex items-center gap-2 text-inherit">
-            <span className="text-amber-400">✦</span>
+            <span className="text-amber-400"></span>
             <span>{portfolioData.personal.firstName}</span>
           </Link>
 
@@ -112,7 +112,7 @@ export function Header() {
             <button
               type="button"
               onClick={toggle}
-              className="hidden size-11 items-center justify-center rounded-full border border-border/60 bg-background/80 backdrop-blur-xl transition-colors hover:bg-muted md:inline-flex"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-border/60 bg-background/80 text-foreground !text-foreground backdrop-blur-xl transition-colors hover:bg-muted"
               aria-label="Toggle dark mode"
             >
               {dark ? (
@@ -157,7 +157,7 @@ export function Header() {
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-border/60 bg-background/80 backdrop-blur-xl transition-colors hover:bg-muted md:hidden"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-border/60 bg-background/80 text-foreground !text-foreground backdrop-blur-xl transition-colors hover:bg-muted md:hidden"
               aria-label="Toggle menu"
             >
               <svg
@@ -188,7 +188,7 @@ export function Header() {
             <Link
               href="/#contact"
               className={cn(
-                "inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm backdrop-blur-sm transition-colors",
+                "hidden md:inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm backdrop-blur-sm transition-colors",
                 scrolled
                   ? "border border-border/60 bg-background/80 text-foreground hover:bg-muted"
                   : isWhiteTopPage

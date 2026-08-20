@@ -17,7 +17,7 @@ export function AboutPreview() {
   }, []);
 
   return (
-    <section id="about" className="bg-background py-20 md:py-32">
+    <section id="about" className="bg-background py-10 md:py-16">
       <div
         ref={ref}
         className={`mx-auto max-w-[1400px] px-6 transition-all duration-1000 md:px-10 ${visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}

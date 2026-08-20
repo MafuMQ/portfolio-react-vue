@@ -16,7 +16,7 @@ export function AboutHero() {
   }, []);
 
   return (
-    <section className="relative pt-32 pb-16 md:pt-44 md:pb-24">
+    <section className="relative pt-16 pb-8 md:pt-20 md:pb-12">
       <div
         ref={ref}
         className={`mx-auto max-w-[1400px] px-6 md:px-12 transition-all duration-1000 ${visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}

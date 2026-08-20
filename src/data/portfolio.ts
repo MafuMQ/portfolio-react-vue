@@ -49,6 +49,30 @@ export const portfolioData = {
   ],
   projects: [
     {
+      id: "ts-galaxy-fc",
+      title: "TS Galaxy FC",
+      description: "An immersive digital experience for TS Galaxy FC that brings fans closer to the game. Features real-time match updates, interactive league standings, personalized news alerts, a dedicated membership portal, and a seamless e-commerce store for official merchandise.",
+      tags: "React / Firebase / GCP / Express.js / Medusa.js",
+      year: "2026",
+      href: "#",
+      liveUrl: "https://tsgalaxyfc.com/",
+      poster: "/projects/p_tsgfc.jpg",
+      logo: "",
+      gradient: "linear-gradient(to right bottom, oklch(0.5 0.2 15) 0%, oklch(0.3 0.2 20) 50%, oklch(0.1 0.1 25) 100%)",
+    },
+    {
+      id: "contractor-intelligence",
+      title: "Contractor Intelligence",
+      description: "An AI-powered tender management platform that automates the entire bidding lifecycle. It analyzes complex tender requirements, evaluates compliance and win probability, and streamlines BOQ generation, pricing, and proposal creation.",
+      tags: "AI / Node.js / Python / Firebase / GCP",
+      year: "2026",
+      href: "#",
+      liveUrl: "https://contractor-intelligence.vercel.app/",
+      poster: "/projects/p_ci.jpg",
+      logo: "",
+      gradient: "linear-gradient(to right bottom, oklch(0.5 0.15 160) 0%, oklch(0.35 0.12 165) 50%, oklch(0.2 0.08 170) 100%)",
+    },
+    {
       id: "instagoods",
       title: "InstaGoods",
       description: "A fully functional e-commerce platform with cart and checkout capabilities.",
@@ -74,50 +98,52 @@ export const portfolioData = {
       logo: "",
       gradient: "linear-gradient(to right bottom, oklch(0.65 0.25 340) 0%, oklch(0.5 0.2 345) 50%, oklch(0.3 0.15 350) 100%)",
     },
-    {
-      id: "ts-galaxy-fc",
-      title: "TS Galaxy FC",
-      description: "An immersive digital experience for TS Galaxy FC that brings fans closer to the game. Features real-time match updates, interactive league standings, personalized news alerts, a dedicated membership portal, and a seamless e-commerce store for official merchandise.",
-      tags: "React / Firebase / GCP / Express.js / Medusa.js",
-      year: "2026",
-      href: "#",
-      liveUrl: "https://tsgalaxyfc.com/",
-      poster: "/projects/p_tsgfc.jpg",
-      logo: "",
-      gradient: "linear-gradient(to right bottom, oklch(0.5 0.2 15) 0%, oklch(0.3 0.2 20) 50%, oklch(0.1 0.1 25) 100%)",
-    },
-    {
-      id: "contractor-intelligence",
-      title: "Contractor Intelligence",
-      description: "An AI-powered tender management platform that automates the entire bidding lifecycle. It analyzes complex tender requirements, evaluates compliance and win probability, and streamlines BOQ generation, pricing, and proposal creation.",
-      tags: "AI / Node.js / Python / Firebase / GCP",
-      year: "2026",
-      href: "#",
-      liveUrl: "https://contractor-intelligence.vercel.app/",
-      poster: "/projects/p_ci.jpg",
-      logo: "",
-      gradient: "linear-gradient(to right bottom, oklch(0.5 0.15 160) 0%, oklch(0.35 0.12 165) 50%, oklch(0.2 0.08 170) 100%)",
-    },
   ],
   labs: [
     {
-      name: "AI Interface Kit",
-      desc: "A set of unstyled React components for building conversational interfaces.",
-      href: "#",
-      tags: "React / NPM / Tailwind",
+      name: "New Profit Optimization Platform",
+      desc: "A platform for businesses to optimize for profitability, using linear programming to discover the best combination of products to sell to maximize profit, given a set of constraints.",
+      href: "https://ipangela-finance.vercel.app/",
+      tags: "Flask / AI / Linear Programming",
+      image: "/projects/p_ipangela.jpg"
     },
     {
-      name: "Chroma",
-      desc: "An experimental color space explorer built with WebGL.",
-      href: "#",
-      tags: "WebGL / React / Math",
+      name: "Facial Recognition",
+      desc: "A web application that uses facial recognition technology to compare 2 images and determine if they are of the same person, leveraging advanced machine learning algorithms.",
+      href: "https://d21v4clbz3po4x.cloudfront.net/",
+      tags: "OpenCV / Python / AI",
+      image: "/projects/p_facial_recognition.jpg"
     },
     {
-      name: "Mono",
-      desc: "A minimal, distraction-free writing environment for the browser.",
-      href: "#",
-      tags: "React / LocalStorage",
+      name: "Break-Even Calculators Suite",
+      desc: "A collection of calculators that determine and visualize the break-even point for various scenarios, helping homeowners and businesses make informed financial decisions.",
+      href: "https://calculators-xi-seven.vercel.app/",
+      tags: "Flask / Numpy",
+      image: "/projects/p_calculators.jpg"
     },
+
+
+    {
+      name: "Label Creation & Visualizations",
+      desc: "Created Logo and it's visualization as a label for various products.",
+      href: "https://mafumbangeni.blogspot.com/2024/07/label-visualizations.html",
+      tags: "Graphic Design",
+      image: "/projects/p_label.jpg"
+    },
+    {
+      name: "Apparel Visualizations",
+      desc: "Visualizations based on logo for apparel products, showcasing the logo in various styles and contexts.",
+      href: "https://mafumbangeni.blogspot.com/2024/07/apparel-visualizations-based-on-logo.html",
+      tags: "Graphic Design",
+      image: "/projects/p_apparel.png"
+    },
+    {
+      name: "Graphical Art",
+      desc: "A collection of graphical art pieces created using various design tools, showcasing creativity and design skills.",
+      href: "https://yonkerface.wixsite.com/main",
+      tags: "Graphic Design",
+      image: "/projects/p_art.jpg"
+    }
   ],
   howIWork: [
     { 

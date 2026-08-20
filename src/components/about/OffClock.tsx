@@ -19,7 +19,7 @@ export function OffClock() {
   }, []);
 
   return (
-    <section className="bg-background py-16 md:py-32">
+    <section className="bg-background py-8 md:py-16">
       <div
         ref={ref}
         className={`mx-auto max-w-[1400px] px-6 md:px-12 transition-all duration-1000 ${visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}
